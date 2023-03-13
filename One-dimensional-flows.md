@@ -20,7 +20,7 @@ Consider the 1d system $\dfrac{dx}{dt} = f(x)$.  If $\frac{df}{dx}(x*) = 0$ for 
 
 What do we learn about the system from finding $f'(x^*) = 0$?
 
-What is the difference between finding $f'(x^*)$ and finding $\ddot f(x^*)$?
+What is the difference between finding $f'(x*)$ and finding $\ddot f(x*)$?
 
 How does linearization connect to taking a Taylor expansion?
 
