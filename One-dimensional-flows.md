@@ -4,7 +4,9 @@
 
 What is the difference between a linear and a nonlinear dynamical system?
 
-Observation: In order for a solution to approach a fixed point, growth needs to decelerate.
+Observation: In order for a solution to approach a fixed point (but not reach it), growth needs to decelerate.
+
+It is confusing that we approach fixed points but don't reach them.
 
 If $f'(x)$ is not acceleration, what is a good way to think of it?  
 
@@ -13,6 +15,14 @@ If $f'(x)$ is not acceleration, what is a good way to think of it?
 For the system $\dot x = r x(1-x/K)$ (a logistic model), both $r$ and $\dot x$ are sometimes referred to as a growth rate.  In what way are they both growth rates?
 
 What is a characteristic time scale?
+
+### Plots
+
+To analysis $\dot x = f(x)$, plots of $\frac{dx}{dt}$ vx $x$ are relevant.  How are these different from plots of $x$ vs $t$?
+
+What do we learn from the graph of $f(x)$ vs $x$?
+
+
 
 ## Linearizing about a fixed point
 
@@ -32,11 +42,13 @@ What is the difference between exponential relaxation to an equilibrium and alge
 
 ## Solutions do not oscillate
 
-Given that $\sin x$ is a periodic function, is $\dot x = \sin x$ a 1d system with oscillation?
+Given that $\sin x$ is a periodic function, why isn't $\dot x = \sin x$ a 1d system with oscillation?
 
 Can it really be true that there is no $f(x)$ such that $\dot x = f(x)$ has periodic solutions?
 
 What does it mean for the vector-field to be well-defined?  How does that connect to ruling out oscillation in solutions?
+
+How can we be certain that solutions are either monotonically increasing, monotonically decreasing, or constant?
 
 
 # Bifurcations
